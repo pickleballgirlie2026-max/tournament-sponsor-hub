@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10243d">
+<title>Official Sponsor Hub | The Ferrer's Family & Friends Pickleball Tournament</title>
+<style>
+:root{--navy:#10243d;--navy2:#18395b;--gold:#d6ad58;--ink:#101820;--paper:#f5f6f8;--muted:#64748b}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:42px 18px 34px;text-align:center;border-bottom:5px solid var(--gold)}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:11px;color:#f0d99e;font-weight:700}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.05;margin:13px 0 10px;letter-spacing:.02em}
+header p{margin:7px auto;max-width:620px;color:#e2e8f0;line-height:1.55}
+.event{font-size:13px;font-weight:700;color:#f4dca3;margin-top:14px}
+main{max-width:1080px;margin:0 auto;padding:26px 16px 46px}
+.intro{text-align:center;margin:4px auto 24px;max-width:680px}
+.intro h2{color:var(--navy);font-size:24px;margin:0 0 8px}
+.intro p{color:var(--muted);line-height:1.55;margin:0}
+.tools{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px 0 24px}
+input{width:min(100%,360px);padding:13px 15px;border:1px solid #cbd5e1;border-radius:999px;font-size:15px;outline-color:var(--gold)}
+.count{font-size:12px;color:var(--muted);align-self:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:15px}
+.card{background:#fff;border:1px solid #e2e8f0;border-top:3px solid var(--gold);border-radius:15px;padding:18px;box-shadow:0 5px 18px rgba(16,36,61,.06);display:flex;flex-direction:column;min-height:190px}
+.monogram{width:43px;height:43px;border-radius:12px;background:var(--navy);color:#f4dca3;display:grid;place-items:center;font-weight:800;letter-spacing:.04em;margin-bottom:12px}
+.card h3{margin:0 0 5px;color:var(--navy);font-size:18px}
+.category{font-size:12px;color:var(--muted);margin-bottom:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.links a{text-decoration:none;background:#eef2f7;color:var(--navy);border:1px solid #dbe3ec;border-radius:999px;padding:8px 11px;font-size:12px;font-weight:700}
+.links a:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.note{font-size:11px;color:#8a5a16;margin-top:10px;line-height:1.4}
+.callout{margin:28px 0 0;background:var(--navy);color:#fff;border-radius:16px;padding:22px;text-align:center;border:1px solid #294768}
+.callout h2{margin:0 0 8px;color:#f4dca3;font-size:21px}
+.callout p{margin:0;color:#e2e8f0;line-height:1.55;font-size:14px}
+footer{text-align:center;color:#64748b;font-size:12px;padding:18px}
+@media(max-width:520px){header{padding-top:34px}main{padding-left:13px;padding-right:13px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Official Tournament Sponsors</div>
+<h1>PLAY. CONNECT. SUPPORT.</h1>
+<p>Meet the brands and local businesses supporting our pickleball community.</p>
+<div class="event">THE FERRER'S FAMILY &amp; FRIENDS PICKLEBALL TOURNAMENT<br>DECEMBER 20, 2026 · BAIS CITY</div>
+</header>
+<main>
+<section class="intro">
+<h2>Our Sponsors</h2>
+<p>Explore their social pages, follow their updates, and show some love to the businesses that help make this event possible.</p>
+</section>
+<div class="tools">
+<input id="search" type="search" placeholder="Search sponsors..." aria-label="Search sponsors">
+<span class="count" id="count">14 official sponsors</span>
+</div>
+<section class="grid" id="sponsors" aria-label="Official tournament sponsors"></section>
+<section class="callout">
+<h2>FOLLOW. SHARE. SUPPORT.</h2>
+<p>Tap the social media buttons to visit each sponsor's page. To claim a tournament giveaway, show the giveaway team the sponsor pages you followed.</p>
+</section>
+</main>
+<footer>Thank you for supporting our pickleball community · The Ferrer's Family &amp; Friends</footer>
+<script>
+const sponsors = [{"name": "Soxter Pickleball", "category": "Pickleball brand", "links": {"Facebook": "https://www.facebook.com/share/1CmPqLPRDD/?mibextid=wwXIfr", "Instagram": "https://www.instagram.com/soxter_ph?avpt=ajUwaGViaW8zd201", "Instagram – Pickleball": "https://www.instagram.com/soxter.pickleball?gwpx=YTJiMnJ0cnV3Njdh", "TikTok": "https://www.tiktok.com/@soxterofficial_", "TikTok – Team": "https://www.tiktok.com/@soxterteam"}}, {"name": "Fried Egz", "category": "Food & local business", "links": {"Facebook": "https://www.facebook.com/share/18maBHZUTa/?mibextid=wwXIfr", "Instagram": "https://www.instagram.com/fried_egzzz?fqnt=MWMyc3UxOHpnemZ4bA%3D%3D&utm_source=qr", "TikTok": "https://www.tiktok.com/@fried_egzzz"}}, {"name": "Pickleball Girlie", "category": "Pickleball community & media", "links": {"Facebook": "https://www.facebook.com/share/1984CAShV7/?mibextid=wwXIfr", "Instagram": "https://www.instagram.com/pickl_eballgirlie?bqrl=MWt5ajkyZDM5NTRsNA%3D%3D&utm_source=qr", "TikTok": "https://www.tiktok.com/@pickl_eballgirlie", "Threads": "QR code included in supplied PDF; destination not yet decoded", "YouTube": "https://www.youtube.com/@PickleballGirlie"}}, {"name": "Bellissima Court Style", "category": "Court style & apparel", "links": {"Facebook": "https://www.facebook.com/share/1Gy4rdV2Va/?mibextid=wwXIfr", "Instagram": "https://www.instagram.com/bellissima_sheila?knvt=amZpcm11bTloMWhz&utm_source=qr"}}, {"name": "Ryvl Pickleball", "category": "Pickleball brand", "links": {"Facebook": "https://www.facebook.com/share/1AMcntaf2t/?mibextid=wwXIfr", "Instagram": "https://www.instagram.com/ryvlpickleball?bqrl=Y2s1OHA0OHFxamZw&utm_source=qr", "TikTok": "https://www.tiktok.com/@ryvl_pickleball"}}, {"name": "Edgelab Customs", "category": "Pickleball accessories & customs", "links": {"Facebook": "https://www.facebook.com/share/1LxxQxr6x1/?mibextid=wwXIfr"}}, {"name": "Surtida Pickleball", "category": "Pickleball brand", "links": {"Facebook": "https://www.facebook.com/surtidadumaguete", "Instagram": "https://www.instagram.com/surtidadumaguete?utm_source=qr", "TikTok": "https://www.tiktok.com/@surtida.dumaguete"}}, {"name": "MV Pickleball Philippines", "category": "Pickleball brand", "links": {"Facebook": "https://www.facebook.com/mvpickleballphilipines", "Instagram": "https://www.instagram.com/mvpickleball.ph?gwpx=N2RzaTdubHB4MjB2&utm_source=qr", "TikTok": "https://www.tiktok.com/@mvpickleball"}}, {"name": "Kicks Hub Duma", "category": "Footwear & retail", "links": {"Facebook": "https://www.facebook.com/gowickd", "Instagram": "https://www.instagram.com/kickshub.duma?evlk=aG1tb3NxaTd4dTVs&utm_source=qr"}}, {"name": "Jais Sells Things", "category": "Local business", "links": {"Facebook": "https://www.facebook.com/jstco.ph", "Instagram": "https://www.instagram.com/jaijeun?dmpr=MWxmbmVoaHR3aHc2eQ%3D%3D&utm_source=qr"}}, {"name": "Wickd’ Performance", "category": "Sports performance", "links": {"Facebook": "https://www.facebook.com/profile.php?id=61588064176242", "Instagram": "https://www.instagram.com/gowickd?bqrl=MXR6c3Z1dnljaWxrcQ%3D%3D&utm_source=qr"}}, {"name": "Dragonfly Pickleball", "category": "Pickleball brand", "links": {"Facebook": "https://www.facebook.com/dragonflypb.pro", "Instagram": "https://www.instagram.com/dragonfly.pb?avpt=ZDVhOGRyNHd4N3Z1&utm_source=qr", "TikTok": "https://www.tiktok.com/@dragonfly.pb"}}, {"name": "Proactive Wellness Rehab", "category": "Health & wellness", "links": {"Facebook": "https://www.facebook.com/proactivedgt", "Instagram": "https://www.instagram.com/proactivedgt?hvrq=eGlocWhyNmtxenQ3&utm_source=qr"}}, {"name": "Burn Room Pickleball Court", "category": "Pickleball facility", "links": {"Facebook": "https://www.facebook.com/profile.php?id=61575536924307", "Instagram": "https://www.instagram.com/burnroomofficial?knvt=OGsxYzhrbmVoOWF6&utm_source=qr"}}];
+const root=document.getElementById('sponsors');
+const search=document.getElementById('search');
+const count=document.getElementById('count');
+const icons={'Facebook':'f','Instagram':'◎','TikTok':'♪','YouTube':'▶','Threads':'@'};
+function render(){
+ const q=search.value.trim().toLowerCase();
+ const filtered=sponsors.filter(s=>(s.name+' '+s.category).toLowerCase().includes(q));
+ root.innerHTML=filtered.map(s=>{
+  const initials=s.name.split(/\\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase();
+  const buttons=Object.entries(s.links).filter(([k,v])=>v.startsWith('http')).map(([k,v])=>`<a href="${v}" target="_blank" rel="noopener noreferrer">${icons[k.split(' – ')[0]]||'↗'} ${k}</a>`).join('');
+  const note=Object.values(s.links).some(v=>!v.startsWith('http'))?'<div class="note">Some additional profile QR destinations from the supplied PDF still need verification.</div>':'';
+  return `<article class="card"><div class="monogram">${initials}</div><h3>${s.name}</h3><div class="category">${s.category}</div><div class="links">${buttons}</div>${note}</article>`;
+ }).join('');
+ count.textContent=`${filtered.length} of ${sponsors.length} official sponsors`;
+}
+search.addEventListener('input',render);render();
+</script>
+</body>
+</html>
